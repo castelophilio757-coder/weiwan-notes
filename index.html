@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="一名北航大一学生的个人博客，记录数学、机器学习、智能体和校园日常。">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>未完笔记</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="site.css">
+  <script src="posts.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home"><span class="mark" aria-hidden="true">∿</span><span data-name>未完笔记</span></a>
+      <nav aria-label="主导航">
+        <a href="#home" data-nav="home">首页</a>
+        <a href="#archive" data-nav="archive">归档</a>
+        <a href="#about" data-nav="about">关于</a>
+      </nav>
+      <button class="theme" id="theme" type="button" aria-label="深色模式" aria-pressed="false">☾</button>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">BEIHANG · PERSONAL BLOG</p>
+        <h1 id="hero-title" data-name>未完笔记</h1>
+        <p class="hero-description">在北航读大一。写下学到的、试过的，<br class="desktop-break">还有值得记住的日常。</p>
+        <a class="hero-link" href="#archive">查看文章归档</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <canvas id="surface"></canvas>
+        <span class="plot-label">F(x, y) = sin(r) / r</span>
+      </div>
+    </section>
+    <div class="columns">
+      <section id="feed" aria-labelledby="feed-title">
+        <div class="section-head">
+          <div><p class="eyebrow">NOTEBOOK</p><h2 id="feed-title" tabindex="-1">最新文章</h2></div>
+          <label class="search"><span aria-hidden="true"></span><input id="search" type="search" placeholder="搜索文章…" aria-label="搜索标题、摘要或标签"></label>
+        </div>
+        <div class="filters" id="filters" aria-label="按分类筛选"></div>
+        <p class="sr-only" id="results" role="status"></p>
+        <div id="posts"></div>
+        <noscript><p>请启用 JavaScript 后浏览文章。</p></noscript>
+      </section>
+      <section id="detail" class="panel reading" hidden></section>
+      <aside id="sidebar" aria-label="博客信息">
+        <section class="panel profile">
+          <div class="profile-title">
+            <div class="avatar" aria-hidden="true">北</div>
+            <div><h2 id="author">北航大一学生</h2><p>北京航空航天大学</p></div>
+          </div>
+          <p id="bio"></p>
+          <a href="#about">关于我</a>
+        </section>
+        <section class="panel topics">
+          <h2>文章分类</h2>
+          <div id="topics"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer class="wrap footer"><span data-name>未完笔记</span><a href="#home">返回首页</a></footer>
+</body>
+</html>
